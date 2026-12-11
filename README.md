@@ -56,7 +56,7 @@ The language side has no ROS dependency, so the parser, grammar, dataset
 builder, and metric suite run on any machine:
 
 ```bash
-git clone https://github.com/sbull2023/stretch-trajectory-llm
+git clone https://github.com/sbull2023/stretch-trajectory-llm.git
 cd stretch-trajectory-llm
 pip install -e ".[dev]"
 pytest tests/
